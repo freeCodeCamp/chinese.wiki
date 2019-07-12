@@ -12,7 +12,7 @@ Happy coding, happy life ^_^
 - [ES5 to ESNext — here’s every feature added to JavaScript since 2015](https://www.freecodecamp.org/news/es5-to-esnext-heres-every-feature-added-to-javascript-since-2015-d0c255e13c6e/)
 - [A quick intro to Higher-Order Functions in JavaScript](https://www.freecodecamp.org/news/a-quick-intro-to-higher-order-functions-in-javascript-1a014f89c6b/)（译者：[@jingruzhang](https://github.com/jingruzhang)）
 - [Async Generators as an alternative to State Management](https://www.freecodecamp.org/news/async-generators-as-an-alternative-to-state-management/?fbclid=IwAR2Py7k7WayAE_zq4tkd99pj3oBP7scsKp9mZbPCtv_zJqvhN4eOVAef6M8)
-- [How To Master Async/Await With This Real World Example](https://www.freecodecamp.org/news/how-to-master-async-await-with-this-real-world-example-19107e7558ad/?fbclid=IwAR00hhMz9VwJWqqnLmIft2cWU8A6tQ6S2whGQKbUihPg6XsykmddDlKFuFs)
+- [How To Master Async/Await With This Real World Example](https://www.freecodecamp.org/news/how-to-master-async-await-with-this-real-world-example-19107e7558ad/?fbclid=IwAR00hhMz9VwJWqqnLmIft2cWU8A6tQ6S2whGQKbUihPg6XsykmddDlKFuFs)（译者：[zlv2s](https://github.com/zlv2s)）
 - [Animating height - the right way](https://www.freecodecamp.org/news/animating-height-the-right-way/?fbclid=IwAR1Py8cbWrNbwMyZXSvWFVTNFGxqCnFzMP0aRGKg2qbEdPKhgzUs3s19YQc)
 
 
