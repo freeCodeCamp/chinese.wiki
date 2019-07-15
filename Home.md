@@ -51,7 +51,7 @@ Happy coding, happy life ^_^
 
 
 ### 其他
-- **[News Tags](https://gist.github.com/scissorsneedfoodtoo/6c4c1fdc130bf540cf6a68d9d37bf3a2)**（近期重要任务👍）
+- **[News Tags](https://gist.github.com/scissorsneedfoodtoo/6c4c1fdc130bf540cf6a68d9d37bf3a2)**（近期重要任务👍）（译者：[@jingruzhang](https://github.com/jingruzhang)）
 - [Want to know how Deep Learning works? Here’s a quick guide for everyone](https://www.freecodecamp.org/news/want-to-know-how-deep-learning-works-heres-a-quick-guide-for-everyone-1aedeca88076/)
 - [How to make your website clean and maintainable with GraphQL](https://www.freecodecamp.org/news/how-to-make-your-website-clean-and-maintainable-with-graphql-13fe06098656/)
 - [My First Weekend of Deep Learning](https://blog.floydhub.com/my-first-weekend-of-deep-learning/)（译者：[@zhicheng](https://github.com/ZhichengChen)）
