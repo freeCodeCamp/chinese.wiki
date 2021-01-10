@@ -28,7 +28,7 @@ Collaborator（@miyaliu666，@TechQuery，@MMMAY521）确定中文翻译后，�
 |✅ | Focus | [聚焦](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Global_attributes/tabindex) | `技术术语` | 用 <kbd>Tab</kbd> 键选中的元素，或通过鼠标指针点击选中的输入框、按钮等 | @S1ngS1ng |@miyaliu666 |
 |✅ | Web Fonts | [Web 字体](https://developer.mozilla.org/zh-CN/docs/Learn/CSS/%E4%B8%BA%E6%96%87%E6%9C%AC%E6%B7%BB%E5%8A%A0%E6%A0%B7%E5%BC%8F/Web_%E5%AD%97%E4%BD%93) | `技术术语` | 网页中加载的字体 | @S1ngS1ng |@miyaliu666 |
 |✅ | Font Family | [字体族名](https://developer.mozilla.org/zh-CN/docs/Web/CSS/font-family) | `技术术语` |  | @S1ngS1ng |@miyaliu666 |
-|✅ | Viewport | [视口](https://developer.mozilla.org/zh-CN/docs/Glossary/Viewport) | `技术术语` | 展示在浏览器窗口中的网页 | @S1ngS1ng | |
+|✅ | Viewport | [视口](https://developer.mozilla.org/zh-CN/docs/Glossary/Viewport) | `技术术语` | 展示在浏览器窗口中的网页 | @S1ngS1ng |@miyaliu666 |
 |✅ | Form Control/Widget | [表单部件](https://developer.mozilla.org/zh-CN/docs/Learn/HTML/Forms/The_native_form_widgets) | `技术术语` | 网页中加载的字体 | @S1ngS1ng |@miyaliu666 |
 |✅ | Closing Tag | [结束标签](https://developer.mozilla.org/zh-CN/docs/Learn/HTML/Introduction_to_HTML/Getting_started) | `技术术语` |  | @S1ngS1ng |@miyaliu666 |
 |✅ | Items (in array) | （数组）元素 | `技术术语` | 数组中的“项目”即为元素 | @S1ngS1ng |@miyaliu666 |
