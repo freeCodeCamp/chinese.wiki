@@ -21,7 +21,7 @@ Collaborator（@miyaliu666，@TechQuery，@MMMAY521）确定中文翻译后，�
 | --- | --- | --- | --- | --- | --- | --- |
 |✅ | React | `无需翻译` | `技术术语` |需根据上下文判断，用作动词时，应翻译为“（对…）作出反应” |  |@miyaliu666  |
 |✅ | multi-threading   | 多线程| `技术术语`| | |@miyaliu666 |  
-| | Block | 限制访问 | `俚语` | a.k.a. GFW、屏蔽、禁止访问 | @S1ngS1ng | |
+|✅ | Block | 限制访问 | `俚语` | a.k.a. GFW、屏蔽、禁止访问 | @S1ngS1ng |@miyaliu666 |
 |✅ | function   | 函数| `技术术语`|需根据上下文判断，有时翻译为“功能” | |@miyaliu666 |  
 |✅ | Element | [元素](https://developer.mozilla.org/zh-CN/docs/Glossary/%E5%85%83%E7%B4%A0) | `技术术语` | 写在代码中的叫做 Tag（标签），展示在页面上叫做 Element（元素）| @S1ngS1ng |@miyaliu666 |
 |✅ | Enclosed content | [内容](https://developer.mozilla.org/zh-CN/docs/Learn/HTML/Introduction_to_HTML/Getting_started) | `技术术语` | HTML 开始标签和结束标签之间的 content | @S1ngS1ng |@miyaliu666 |
